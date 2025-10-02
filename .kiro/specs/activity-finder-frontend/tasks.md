@@ -7,14 +7,14 @@
   - Configure development tools (ESLint, Prettier, Husky for git hooks)
   - _Requirements: 8.1, 8.2, 9.1_
 
-- [ ] 2. Design system and base components
-- [ ] 2.1 Extract and implement design tokens from Figma
+- [x] 2. Design system and base components
+- [x] 2.1 Extract and implement design tokens from Figma
   - Set up Figma Tokens plugin and extract color palette, typography, spacing, and shadow tokens
   - Configure Tailwind config with exact design system values
   - Create design token documentation and validation
   - _Requirements: 8.1, 8.2_
 
-- [ ] 2.2 Build foundational UI components
+- [x] 2.2 Build foundational UI components
   - Implement Button component with all variants (primary, secondary, ghost, danger)
   - Create Input components (text, select, textarea) with consistent styling and validation states
   - Build Card component for provider + venue display with exact Figma styling
